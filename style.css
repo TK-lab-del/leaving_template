@@ -1,4 +1,6 @@
 /*-- ブラウザバック押下時ポップアップ --*/
+@import url("https://use.fontawesome.com/releases/v5.0.6/css/all.css");
+
 #popup_back01 {
     position: fixed;
     top: 0;
