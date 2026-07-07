@@ -1,0 +1,151 @@
+/*-- ブラウザバック押下時ポップアップ --*/
+#popup_back01 {
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: rgba(0, 0, 0, 0.8);
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    opacity: 0;
+    z-index: -1000; /*初期状態*/
+}
+#popup_back01 .inner {
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: auto;
+    padding: 0;
+    width: 90%;
+    max-width: 600px;
+}
+#popup_back01 .inner dl,
+#popup_back01 .inner ul,
+#popup_back01 .inner div,
+#popup_back01 .inner p {
+    margin: 0;
+    padding: 0;
+}
+#popup_back01 .inner dl.list_near dt {
+    position: relative;
+    background: #ff3399;
+    margin: 0;
+    padding: 0.3em 1em 0.3em 2.5em;
+    color: #fff;
+    border-radius: 0.5em 0.5em 0 0;
+}
+#popup_back01 .inner dl.list_near dt::before {
+    position: absolute;
+    left: 1em;
+    top: 0.3em;
+    font-family: "Font Awesome 5 Free";
+    font-weight: 900;
+    content: "\f004";
+}
+#popup_back01 .inner dl.list_near dd {
+    background: #fff;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    border-radius: 0 0 0.5em 0.5em;
+}
+#popup_back01 .inner dl.list_near dd ul li {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin: 0;
+    padding: 3% 1em;
+    font-size: 0.9em;
+    border-top: dashed 2px #ebe5e5;
+}
+#popup_back01 .inner dl.list_near dd ul li:first-child {
+    border-top: none;
+}
+#popup_back01 .inner dl.list_near dd ul li img {
+    max-width: 100%;
+}
+#popup_back01 .inner dl.list_near dd ul li .image {
+    width: 35%;
+    text-align: center;
+}
+#popup_back01 .inner dl.list_near dd ul li .data {
+    width: 60%;
+}
+#popup_back01 .inner dl.list_near dd ul li .data p:not(.line) {
+    margin-bottom: 0.3em;
+}
+
+#popup_back01 .inner dl.list_near dd ul li .status {
+    display: inline-block;
+    background: #ff0;
+    color: #e01a63;
+    font-size: 1.2em;
+    line-height: 1;
+}
+#popup_back01 .inner dl.list_near dd ul li .name,
+#popup_back01 .inner dl.list_near dd ul li .distance {
+    position: relative;
+    padding-left: 1.5em;
+}
+#popup_back01 .inner dl.list_near dd ul li .name::before,
+#popup_back01 .inner dl.list_near dd ul li .distance::before {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    font-family: "Font Awesome 5 Free";
+    font-weight: 900;
+    color: #e01a63;
+}
+#popup_back01 .inner dl.list_near dd ul li .name::before {
+    content: "\f007";
+}
+#popup_back01 .inner dl.list_near dd ul li .distance::before {
+    content: "\f3c5";
+}
+#popup_back01 .inner dl.list_near dd ul li .line {
+    display: inline-block;
+}
+#popup_back01 .inner dl.list_near dd ul li .line a {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    background: #00b900;
+    padding: 0.2em 0.8em 0.2em 0.2em;
+    color: #fff;
+    border: solid 1px #229022;
+    border-radius: 0.5em;
+}
+#popup_back01 .inner dl.list_near dd ul li .line a img {
+    width: 5em;
+    height: 4em;
+}
+
+#popup_back01 .inner a {
+    display: block;
+    text-decoration: none !important;
+}
+#popup_back01 .inner .close {
+    position: absolute;
+    top: -0.5em;
+    right: -0.5em;
+    color: #fff;
+    font-size: 2em;
+    cursor: pointer;
+    z-index: 0;
+}
+#popup_back01 .inner .close:after {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: #000;
+    margin: auto;
+    width: 45%;
+    height: 45%;
+    z-index: -1;
+}
